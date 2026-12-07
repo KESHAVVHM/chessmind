@@ -1,0 +1,8 @@
+# Dependencies & build outputs
+node_modules/
+frontend/dist/
+cpp/build*/
+*.exe
+*.o
+*.obj
+.vscode/
